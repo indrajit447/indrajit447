@@ -433,7 +433,7 @@
 <rect class="sq-pop" style="animation-delay:1.198s" x="903" y="133" width="13.5" height="13.5" rx="2.8" fill="#161626"/>
 <rect class="sq-pop" style="animation-delay:1.210s" x="903" y="150" width="13.5" height="13.5" rx="2.8" fill="#161626"/>
 <rect class="sq-pop" style="animation-delay:1.222s" x="903" y="167" width="13.5" height="13.5" rx="2.8" fill="#BEF264"/>
-<rect class="sq-pop" style="animation-delay:1.234s" x="903" y="184" width="13.5" height="13.5" rx="2.8" fill="#BEF264"/>
+<rect class="sq-pop" style="animation-delay:1.234s" x="903" y="184" width="13.5" height="13.5" rx="2.8" fill="#A855F7"/>
 <rect class="sq-pop" style="animation-delay:1.184s" x="920" y="82" width="13.5" height="13.5" rx="2.8" fill="#161626"/>
 <rect class="sq-pop" style="animation-delay:1.196s" x="920" y="99" width="13.5" height="13.5" rx="2.8" fill="#161626"/>
 <rect class="sq-pop" style="animation-delay:1.208s" x="920" y="116" width="13.5" height="13.5" rx="2.8" fill="#161626"/>
@@ -444,7 +444,7 @@
     
       <g class="fade-in" style="animation-delay:0.55s">
         <text x="964" y="94" font-size="11.5" font-weight="700" class="t-secondary">TOTAL CONTRIBUTIONS</text>
-        <text x="964" y="115" font-size="20" font-weight="700" class="t-primary">10</text>
+        <text x="964" y="115" font-size="20" font-weight="700" class="t-primary">11</text>
         <text x="964" y="130" font-size="11.5" class="t-secondary">Dec 14, 2025 – Dec 16, 2026</text>
       </g>
     
