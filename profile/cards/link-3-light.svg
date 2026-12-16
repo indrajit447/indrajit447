@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="305" height="84" viewBox="0 0 305 84" role="img" aria-label="Email Link Button">
+  <title>Email Link Button</title>
+  <style>
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: block; src: url('data:font/woff2;base64,d09GMgABAAAAAASIABAAAAAACOQAAAQuAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiYbHhxaBmA/U1RBVF4AZBEICoVUhEcLHAABNgIkAzQEIAWEPgcgDAcbIQdRlDDOQLKfh7Ex7akSRXg1mVevbAybk3M5tYOImMUfSrxG8P1a2e/P7Nbe/JkLEMpUVFQqCkEhSLJZe8dCxRiE8siKhAT64T3tpalnpdYgpJMygV87WuPXQcp/WID8Xy/7/++dvvv/b1snwC4G3okiDqO5+HLUedRYtDZQkYdjUo8amyiwjMotRd0Q9875CMICNSCESgi0gCseqMzkCFkXGp0IdCX8hwC+SiDSyW7sDNFQBcaInXgUhvm/1AKlcaY6vwLoXOKlCx3elsR6c5n2IiNapL60F8CGdnbsA3X4AyR6ZPbhC61fC+C+uVqLP/8eUPyJlXMhlz5PkhanGcxFEUJHwkQoFiJdKC5pQHDyLFGBjBEWs0ZVCCnGAgQKpChjhHQbab419gHEQ5BQUI6GeRnZVmAsUyjmCkEoVale638rU4mKCrttreW5Y4tMFFAI5HIT0IDpQIXnBEwFJt6MJtdbGgSztL7ALAMbpslSmbFhbjVqGksv3zX2KLqTOUf3XtX3YCZzctKg/yFSFdWUnge7xycjqr47eu7mViYv7T2iovvo6mqkHLmooklZ0/foFTJmlBdPGmShyzBO7b0fViPq+2xX744udDDY9MzZYOnNnPtvR/eUa/IjWVz6wnnMZceYVd8J6DmqS3r4EIK/Xu1KyTZIW7rSavFqhwyDkvKxU0j3tEH/Seg5UTCzAY96LEwQolE4/OlJyU+NjslPSdrmprnkrgoQBqbTQ+v1KTmVRGJbaqnJe+/MENdQ/wQ/dewWmUoifwqZM+kHSi24ATGhIXqiMLUuvcTL19/V3T/EPxuS8PN923Dyg6M4NCvDeIIQxbujuIUfOxnbjUMgPy7QfFJOEctVQb4bxQI5T6x1j/Ffp1/Pvujo8JS9IXw956mj44HuZ4I9zR1nm0SlZwZIxTpPLuflowiDeKPY8NDIrPhsflxOxKr0tP+ixZpnfHb3pgiDVKP4qPDo3OQ82Ls//uF19Ei3PveUn9+p+GY9YTwNkhFWgpMzzmLhzk4JQFoMLbTVY/y5FewCSCtQRnBIIK0mu6h79uaYeH+jo8V3AN7f27RM23/mzudfHv8lKRV9DKAtgeCLufZcJ9p/LmMAkYWbdTjdDBeUEACZ1kngHA88B7dPYgN8EWiM6risTU+skJD1KUTZg9t+jBhmmsOk1yMsrDEPSysVYct00ea25dgWQW1ysqThGnGMWvX4sZjYrlolQpUIDQgVSuVLUahUsRINIhVqEKjus0PV4TGqVakmgytUrFEFQp1kherUKz1LY9Tk5SQVFZ7EXBtYLTBFXiIF8sK9ftY6x+og1Wq0qnsjx6gpS8IkrqCwDZkpXl3LyxTKRylAo85LVKu7FRXSXNmgRj1PCgrFSp2+r1EeuXzVKik4jKp4b0oElTn3P2ogZF+P/4OXgwA=') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; font-display: block; src: url('data:font/woff2;base64,d09GMgABAAAAAASYABAAAAAACLQAAAQ9AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiYbHhxaBmA/U1RBVEwAZBEICoVQhEkLHAABNgIkAzQEIAWEJgcgDAcb+QbIvg3QQ4zRMvtDkoXq4MZqUmMc3GMdhiu0SYl9sfnY/osKnsiu71XNrLpnP4A5iJHkaJXeOaQj6SNIzo7kiP+/3eedPwth9lt6K4U6fWqwVRcXnZoy4eHz9v6fbDfxySzAjKMukDTHpLuZlA8fvDq5HS7lfISwnyCQ3OAgK+B4CW3gUD79A/77H2Adtgdcj1Ohyq4pSeZHIOR/YVlHWm6Gsvp71b+/ZjyAOQx4MMTBUK36NKVaadQ6UMQDWhsF/wQoQAEN6AeSWEb1Kg301+xhBPAAAEEwCALAwx8XwFBiAzbQ7o3CCC7Af1tAoSMz0sRx4igd9mEKkDFhDwFj/0vrhlpZgipdGLkk7HKEC0EU6e53dQKpjgDoBp0AwOBsuUwDcfQFUIjgmwt/cdAOwH4qnJU/hvOnVAC27+VDqK9PoMIgghBGgRwkoAZpfaN5iAELr1IXS0fIMYCDoJIBAAIogAS1DnQCgH4GUMABcuAIkGOAEYAMM3Cggk1JS8+Bs19H39RtcFvaMpEAJyr/FwCiABQBDHAXUaAAkAMAEHSp03Gje0C8Uptv0pu2mvJsIIoHfPnY54HMQ9uSumF8rYAPP5v7pBHTInlvXB4KzIY6ktctLWN619TYtU7qjvEt0op1jETVEt3w4IFURW6y3lqWxm3T1F3Ctl6Qu7dwJ0ePQ/9MlS3Tjst2qrxRUg2dx/19ig2tHVs7rxiz4RLJy53G/jnqBxol8uMTn94v/IfFO76g87BBUo12Yz3JuglP0h6fC5as/O1R+NdUSnlDnUTlQZumWh4r4j8fGXqWKdQOq/Gjs+KCWpdy7ORkZhnHcs9/WjNe8C2/LiBvWP0eW6jYybSuZMUyAd8hTYL3/MpbWf7+5Cqudx7B4QVln06tbMXcIm+9XIl01N2LWOsuLK7QoQuSvxVnciQaj+nZsr3F8eWlJyV7J+0tiS0v98g7k1f7TGVI7dtXVv/74f8q9/XDAyJTJ8a73L5GtEbP9kL4wCu0d9U+p7+1sRazj86cnOL1BLvJNrw4O+R2Qzu34Hi6r9Q63fe4sHI7/Ni8/QuVlR998THqMwgE8bKqlWMAQ4C2drKcZzBAO7vN3vwmPX8F5y3w9D164P516ztcTsbfC4IoAAI2FdMJEzrPAQw/F9UJkJZIQgmfqRfrkMIC+jcB8EQAUbYT5hzB4x5zUMCyAQdxI0AdryoSSvwkJUwdOXR2l1x8RQpQxG4IUoNsJOCRR0HC1FE6Hkb9DMaAUZCekj6XQyVdLRUJNS0NTYfcag6Z7ds7+lrmg/QhPGZIV1Vczb4DLUgfQYxPTES0MUpwmWhdumgNNzPNhR7c+/HNFsiuM/tfKRDEhBEjRDuo9fFAFrTPC201la3M5CgrNCH7i7SKqenQoV0H1AQEGloONR0p46tAegR4VsEXEyw4vnX/IwYIxZfk/3M3AwAA') format('woff2'); }
+    svg {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      shape-rendering: geometricPrecision;
+    }
+    .t-primary { fill: #0F0C1D; }
+    .t-secondary { fill: #675E85; }
+    .t-accent { fill: #7C3AED; }
+    .card-bg { fill: #FAF9FF; stroke: #E3DDF7; stroke-width: 1.5; }
+    .sq-pop {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sq-loop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    }
+    .fade-in {
+      animation: fade-loop 12s ease-out infinite both;
+    }
+    @keyframes sq-loop {
+      0% { opacity: 0; transform: scale(0.35); }
+      3.5% { opacity: 1; transform: scale(1); }
+      79% { opacity: 1; transform: scale(1); }
+      83% { opacity: 0; transform: scale(0.35); }
+      100% { opacity: 0; transform: scale(0.35); }
+    }
+    @keyframes fade-loop {
+      0% { opacity: 0; transform: translateY(4px); }
+      4% { opacity: 1; transform: translateY(0); }
+      79% { opacity: 1; transform: translateY(0); }
+      83% { opacity: 0; transform: translateY(2px); }
+      100% { opacity: 0; transform: translateY(2px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .sq-pop, .fade-in, .name-lit, .streak-hi, .bar-sq, .tower-sq, .tile-flip, .graph-line, .push-done {
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect class="card-bg" x="1" y="1" width="303" height="82" rx="14"/>
+  
+    <g class="fade-in" style="animation-delay:0.40s">
+      <rect x="18" y="18" width="48" height="48" rx="10" fill="#EDE9FE" stroke="#E3DDF7" stroke-width="1"/>
+      <g transform="translate(29, 29) scale(1.0833)" color="#65A30D"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6l8.5 6.5L20.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="80" y="38" font-size="15" font-weight="700" class="t-primary">Email</text>
+      <text x="80" y="58" font-size="12" class="t-secondary">say hi ↗</text>
+    </g>
+    <rect class="sq-pop" style="animation-delay:0.40s" x="248" y="18" width="9" height="9" rx="2" fill="#A78BFA"/>
+<rect class="sq-pop" style="animation-delay:0.48s" x="261" y="18" width="9" height="9" rx="2" fill="#7C3AED"/>
+<rect class="sq-pop" style="animation-delay:0.56s" x="274" y="18" width="9" height="9" rx="2" fill="#65A30D"/>
+  
+</svg>

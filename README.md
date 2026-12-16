@@ -1,58 +1,125 @@
-<h1 align="center">Hey there 👋, I'm <span style="color:#ff9000">Indrajit Naskar</span></h1>
-<h3 align="center">🚀 Full Stack Developer | MERN Stack Learner | Code Enthusiast</h3>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=indrajit447&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
-
----
-
-### 👨‍💻 About Me
-- 🎯 Currently working on **real-world MERN stack projects**
-- 📚 Diving deeper into **React, Node.js & MongoDB**
-- 🧠 Solving problems with **C++, JavaScript, and Python**
-- 💬 Ask me about: `React`, `C++`, `JavaScript`, `Frontend Development`
-- 📬 Reach me at: **naskarindrajit447@gmail.com**
-- 🖥️ Portfolio: [github.com/indrajit447](https://github.com/indrajit447)
-
----
-
-### 🌐 Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/indrajit-naskar" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.facebook.com/rindra.sarkar" target="_blank"><img src="https://img.shields.io/badge/Facebook-%231877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-  <a href="https://instagram.com/innatty_" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://www.codechef.com/users/indrajit_447" target="_blank"><img src="https://img.shields.io/badge/CodeChef-%234285F4?style=for-the-badge&logo=codechef&logoColor=white"/></a>
-</p>
-
----
-
-### 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,cpp,python,bootstrap" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=indrajit447&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=indrajit447&layout=compact&theme=tokyonight" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
+    <img src="profile/cards/header-dark.svg" alt="INDRAJIT animated pixel portrait and contribution header" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=indrajit447&theme=tokyonight" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" />
+    <img src="profile/cards/about-dark.svg" alt="About me git log graph" width="100%" />
+  </picture>
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" />
+    <img src="profile/cards/stack-dark.svg" alt="Tech stack tiles" width="100%" />
+  </picture>
+</p>
 
-### 🧠 Fun Fact
-> *I believe coding is 10% writing code and 90% trying to figure out why it doesn’t work 😄*
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" />
+    <img src="profile/cards/stats-dark.svg" alt="GitHub stats towers" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" />
+    <img src="profile/cards/languages-dark.svg" alt="Top languages 10x10 grid" width="49%" />
+  </picture>
+</p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" />
+    <img src="profile/cards/streak-dark.svg" alt="GitHub contribution graph and streaks" width="100%" />
+  </picture>
+</p>
 
-### 🚀 Let’s Build Together
-If you're passionate about tech, open source, or just want to collaborate on something cool — feel free to connect. Let's code and grow together! 🚀
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg" />
+    <img src="profile/cards/projects-heading-dark.svg" alt="Featured projects heading" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/indrajit447/EMOTIQ-2.0">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg" />
+    <img src="profile/cards/project-0-dark.svg" alt="EMOTIQ-2.0 project card" width="49%" />
+  </picture>
+</a>
+  <a href="https://github.com/indrajit447/portfolio2.0">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
+    <img src="profile/cards/project-1-dark.svg" alt="portfolio2.0 project card" width="49%" />
+  </picture>
+</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/indrajit447/fullstack-chat-app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
+    <img src="profile/cards/project-2-dark.svg" alt="fullstack-chat-app project card" width="49%" />
+  </picture>
+</a>
+  <a href="https://github.com/indrajit447/docs-mini-pp">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
+    <img src="profile/cards/project-3-dark.svg" alt="docs-mini-pp project card" width="49%" />
+  </picture>
+</a>
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/icyyy7_/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-0-light.svg" />
+    <img src="profile/cards/link-0-dark.svg" alt="Instagram profile link" width="23%" />
+  </picture>
+</a>
+  <a href="https://github.com/indrajit447">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
+    <img src="profile/cards/link-1-dark.svg" alt="GitHub profile link" width="23%" />
+  </picture>
+</a>
+  <a href="https://www.linkedin.com/in/indrajit-naskar">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" />
+    <img src="profile/cards/link-2-dark.svg" alt="LinkedIn profile link" width="23%" />
+  </picture>
+</a>
+  <a href="mailto:naskarindrajit447@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
+    <img src="profile/cards/link-3-dark.svg" alt="Email profile link" width="23%" />
+  </picture>
+</a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg" />
+    <img src="profile/cards/footer-dark.svg" alt="git push origin main footer" width="100%" />
+  </picture>
+</p>

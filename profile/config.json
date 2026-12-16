@@ -1,0 +1,130 @@
+{
+  "username": "indrajit447",
+  "shortName": "INDRAJIT",
+  "status": "ONLINE · COOKING",
+  "role": "Full-stack dev · building MERN apps, AI tools & crisp UI",
+  "location": "Kolkata, India",
+  "photo": {
+    "path": "profile/avatar.svg",
+    "mode": "image",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 1,
+      "height": 1
+    },
+    "bgMode": "auto"
+  },
+  "about": [
+    {
+      "message": "feat: cooking EMOTIQ-2.0 — AI mood-based recs & clean UI",
+      "date": "right now"
+    },
+    {
+      "message": "grind: leveling up TypeScript, React, Node.js & MongoDB",
+      "date": "this week"
+    },
+    {
+      "message": "ship: dropped portfolio2.0 + Framer Motion micro-interactions",
+      "date": "last month"
+    },
+    {
+      "message": "init: wrote first C++ & JS lines, locked in since",
+      "date": "2021"
+    }
+  ],
+  "stack": [
+    { "name": "HTML5", "icon": "siHtml5" },
+    { "name": "CSS", "icon": "siCss" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Express", "icon": "siExpress" },
+    { "name": "MongoDB", "icon": "siMongodb" },
+    { "name": "Tailwind CSS", "icon": "siTailwindcss" },
+    { "name": "Bootstrap", "icon": "siBootstrap" },
+    { "name": "Framer", "icon": "siFramer" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Vite", "icon": "siVite" },
+    { "name": "Git", "icon": "siGit" }
+  ],
+  "projects": [
+    {
+      "name": "EMOTIQ-2.0",
+      "url": "https://github.com/indrajit447/EMOTIQ-2.0",
+      "description": "AI mood-driven platform serving personalized movie, book & wellness picks.",
+      "language": "JavaScript",
+      "tags": ["AI", "MERN", "React"]
+    },
+    {
+      "name": "portfolio2.0",
+      "url": "https://github.com/indrajit447/portfolio2.0",
+      "description": "Personal dev portfolio built with TypeScript, slick motion & live demos.",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "UI", "Portfolio"]
+    },
+    {
+      "name": "fullstack-chat-app",
+      "url": "https://github.com/indrajit447/fullstack-chat-app",
+      "description": "Real-time full-stack chat app with auth and instant messaging.",
+      "language": "JavaScript",
+      "tags": ["MERN", "Realtime", "Chat"]
+    },
+    {
+      "name": "docs-mini-pp",
+      "url": "https://github.com/indrajit447/docs-mini-pp",
+      "description": "Draggable floating notes playground powered by Framer Motion physics.",
+      "language": "JavaScript",
+      "tags": ["React", "Motion", "UI"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@icyyy7_",
+      "url": "https://www.instagram.com/icyyy7_/",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@indrajit447",
+      "url": "https://github.com/indrajit447",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "indrajit-naskar",
+      "url": "https://www.linkedin.com/in/indrajit-naskar",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "say hi ↗",
+      "url": "mailto:naskarindrajit447@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FAF9FF",
+      "border": "#E3DDF7",
+      "text": "#0F0C1D",
+      "secondary": "#675E85",
+      "accent": "#7C3AED",
+      "accentBright": "#65A30D",
+      "squares": ["#EDE9FE", "#DDD6FE", "#A78BFA", "#7C3AED", "#65A30D"]
+    },
+    "dark": {
+      "card": "#0A0A12",
+      "border": "#222238",
+      "text": "#F8FAFC",
+      "secondary": "#94A3B8",
+      "accent": "#A855F7",
+      "accentBright": "#BEF264",
+      "squares": ["#161626", "#2E1065", "#6D28D9", "#A855F7", "#BEF264"]
+    }
+  }
+}
