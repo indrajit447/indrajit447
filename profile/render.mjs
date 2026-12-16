@@ -621,16 +621,22 @@ function cardHeaderMarkup(x, y, label, rightText, theme, badge = null, rightX = 
 
 async function renderHeaderCard(config, portraitData, mode, theme, fontSubsetter) {
   const width = 1280;
-  const height = 420;
+  const hasPortrait = Boolean(portraitData);
+  const height = hasPortrait ? 420 : 390;
   const palette = getPortraitPalette(mode, theme);
 
-  // Left: either the direct avatar image as-is or the 40x40 pixel grid
+  // Left: optional avatar image or 40x40 pixel grid
   const pX = 36;
   const pY = 30;
   const portraitRects = [];
-  let extraDefs = "";
+  let extraDefs = `<defs>
+      <radialGradient id="hdr-glow" cx="${hasPortrait ? "18%" : "50%"} " cy="35%" r="60%">
+        <stop offset="0%" stop-color="${theme.accent || theme.squares[3]}" stop-opacity="0.16"/>
+        <stop offset="100%" stop-color="${theme.accent || theme.squares[3]}" stop-opacity="0"/>
+      </radialGradient>
+    </defs>`;
 
-  if (portraitData.kind === "image") {
+  if (portraitData?.kind === "image") {
     const randBg = seededRand(9001);
     const bgCols = 16;
     const bgPitch = 22.5;
@@ -656,7 +662,7 @@ async function renderHeaderCard(config, portraitData, mode, theme, fontSubsetter
       `<image class="fade-in" style="animation-delay:0.2s" href="${portraitData.uri}" x="${pX}" y="${pY}" width="360" height="360" preserveAspectRatio="xMidYMid meet" clip-path="url(#avatar-clip)"/>`,
       `<rect x="${pX}" y="${pY}" width="360" height="360" rx="14" fill="none" stroke="${theme.border}" stroke-width="1.5"/>`
     );
-  } else {
+  } else if (portraitData?.kind === "pixel") {
     const pPitch = 9;
     const pSize = 7.6;
     for (let r = 0; r < 40; r++) {
@@ -671,31 +677,31 @@ async function renderHeaderCard(config, portraitData, mode, theme, fontSubsetter
     }
   }
 
-  // Right: 5x7 pixel font name on a contribution grid
+  // Right (or full width when no avatar): 5x7 pixel font name on a contribution grid
   const shortName = (config.shortName || config.username).toUpperCase().slice(0, 8);
   const colsPerChar = 5;
   const gapCols = 1;
-  const padCols = 2;
+  const padCols = hasPortrait ? 2 : 5;
   const textCols = shortName.length * colsPerChar + Math.max(0, shortName.length - 1) * gapCols;
   const gridCols = textCols + padCols * 2;
   const gridRows = 11; // 2 top + 7 glyph + 2 bottom
 
-  const gridAreaX = 434;
-  const gridAreaW = 810;
-  const pitch = Math.min(16, Math.floor(gridAreaW / gridCols));
-  const sqSize = Math.max(10, pitch - 3);
+  const gridAreaX = hasPortrait ? 434 : 36;
+  const gridAreaW = hasPortrait ? 810 : 1208;
+  const pitch = Math.min(hasPortrait ? 16 : 21, Math.floor(gridAreaW / gridCols));
+  const sqSize = Math.max(10, pitch - (hasPortrait ? 3 : 4));
   const startX = gridAreaX + Math.round((gridAreaW - gridCols * pitch) / 2);
-  const startY = 44;
+  const startY = hasPortrait ? 44 : 36;
 
   const rand = seededRand(1337);
-  const nameMask = Array.from({ length: gridRows }, () => Array(gridCols).fill(false));
+  const nameMask = Array.from({ length: gridRows }, () => Array(gridCols).fill(-1));
   for (let i = 0; i < shortName.length; i++) {
     const ch = PIXEL_FONT_5X7[shortName[i]] || PIXEL_FONT_5X7[" "];
     const baseCol = padCols + i * (colsPerChar + gapCols);
     for (let r = 0; r < 7; r++) {
       for (let c = 0; c < 5; c++) {
         if (ch[r][c] === "1") {
-          nameMask[r + 2][baseCol + c] = true;
+          nameMask[r + 2][baseCol + c] = i;
         }
       }
     }
@@ -709,8 +715,7 @@ async function renderHeaderCard(config, portraitData, mode, theme, fontSubsetter
     for (let c = 0; c < gridCols; c++) {
       const x = startX + c * pitch;
       const y = startY + r * pitch;
-      const bgRoll = rand();
-      const bgLevel = bgRoll > 0.88 ? 2 : bgRoll > 0.68 ? 1 : 0;
+      const bgLevel = rand() > 0.78 ? 1 : 0;
       const bgFill = theme.squares[bgLevel];
       const bgDelay = (c * 0.018 + r * 0.025).toFixed(3);
 
@@ -719,19 +724,14 @@ async function renderHeaderCard(config, portraitData, mode, theme, fontSubsetter
         `<rect class="sq-pop" style="animation-delay:${bgDelay}s" x="${x}" y="${y}" width="${sqSize}" height="${sqSize}" rx="2.8" fill="${bgFill}"/>`
       );
 
-      if (nameMask[r][c]) {
-        // Name square lights up left-to-right, alternating violet->lime gradient across columns
+      const charIdx = nameMask[r][c];
+      if (charIdx >= 0) {
+        // Name square lights up left-to-right, switching violet -> acid lime cleanly on letter boundary
         const colRatio = c / Math.max(1, gridCols - 1);
         const litDelay = (0.35 + colRatio * 1.15 + r * 0.015).toFixed(3);
         const sweepDelay = (1.6 + colRatio * 1.2).toFixed(3);
-        const letterColor =
-          mode === "dark"
-            ? colRatio > 0.55
-              ? theme.squares[4]
-              : theme.squares[3]
-            : colRatio > 0.55
-              ? theme.squares[4]
-              : theme.squares[3];
+        const splitAt = Math.ceil(shortName.length / 2);
+        const letterColor = charIdx >= splitAt ? theme.squares[4] : theme.squares[3];
         nameRects.push(
           `<rect class="name-lit" style="animation-delay:${litDelay}s" x="${x}" y="${y}" width="${sqSize}" height="${sqSize}" rx="2.8" fill="${letterColor || litFill}"/>`,
           `<rect class="name-sweep" style="animation-delay:${sweepDelay}s" x="${x}" y="${y}" width="${sqSize}" height="${sqSize}" rx="2.8" fill="${sweepFill}"/>`
@@ -776,7 +776,7 @@ async function renderHeaderCard(config, portraitData, mode, theme, fontSubsetter
   const statusW = Math.max(150, statusText.length * 7.4 + 34);
   const body = `
     ${extraDefs}
-    ${portraitData.kind === "image" ? `<rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="14" fill="url(#hdr-glow)"/>` : ""}
+    <rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="14" fill="url(#hdr-glow)"/>
     ${portraitRects.join("\n    ")}
     ${nameRects.join("\n    ")}
     <text x="${startX}" y="${textY}" font-size="21" font-weight="700" class="t-primary fade-in" style="animation-delay:0.65s">${esc(roleText)}</text>
@@ -1528,10 +1528,13 @@ async function main() {
     console.log("No profile/data/github.json found; rendering with Sample data labels.");
   }
 
-  const portraitData =
-    config.photo.mode === "image"
-      ? { kind: "image", uri: await extractDirectAvatarUri(config.photo) }
-      : { kind: "pixel", grid: await extractPortraitGrid(config.photo) };
+  let portraitData = null;
+  if (config.photo?.path && config.photo?.mode !== "none") {
+    portraitData =
+      config.photo.mode === "image"
+        ? { kind: "image", uri: await extractDirectAvatarUri(config.photo) }
+        : { kind: "pixel", grid: await extractPortraitGrid(config.photo) };
+  }
 
   await rm(CARDS_DIR, { recursive: true, force: true });
   await mkdir(CARDS_DIR, { recursive: true });

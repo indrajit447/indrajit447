@@ -4,17 +4,6 @@
   "status": "ONLINE · COOKING",
   "role": "Full-stack dev · building MERN apps, AI tools & crisp UI",
   "location": "Kolkata, India",
-  "photo": {
-    "path": "profile/avatar.svg",
-    "mode": "image",
-    "crop": {
-      "left": 0,
-      "top": 0,
-      "width": 1,
-      "height": 1
-    },
-    "bgMode": "auto"
-  },
   "about": [
     {
       "message": "feat: cooking EMOTIQ-2.0 — AI mood-based recs & clean UI",
