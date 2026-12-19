@@ -73,7 +73,7 @@
 <rect class="tower-sq" style="animation-delay:0.250s" x="64" y="238" width="35.2" height="16" rx="3.5" fill="#A78BFA"/>
 <rect class="tower-sq" style="animation-delay:0.325s" x="64" y="218" width="35.2" height="16" rx="3.5" fill="#A78BFA"/>
 
-      <text class="fade-in t-primary" style="animation-delay:0.450s" x="81.6" y="208" text-anchor="middle" font-size="14.5" font-weight="700">11</text>
+      <text class="fade-in t-primary" style="animation-delay:0.450s" x="81.6" y="208" text-anchor="middle" font-size="14.5" font-weight="700">21</text>
       <text x="81.6" y="322" text-anchor="middle" font-size="12.5" class="t-secondary">Commits</text>
     
 <line x1="172" y1="298" x2="207.2" y2="298" stroke="#E3DDF7" stroke-width="1.5"/>
